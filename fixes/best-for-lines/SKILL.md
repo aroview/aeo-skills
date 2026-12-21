@@ -3,7 +3,7 @@ name: best-for-lines
 description: Writes one plain 'best for' line for the product and puts it everywhere AI reads it: homepage, pricing, comparison pages, schema, profiles. Ships a PR plus aeo/best-for.md. Use when AI shortlists name competitors 'for agencies' or 'for startups' but not you, or when positioning is vague.
 metadata:
   author: aroview
-  source: https://github.com/sunlitugc/aeo-skills
+  source: https://github.com/aroview/aeo-skills
   version: 1.0.0
 ---
 

@@ -3,7 +3,7 @@ name: llms-txt
 description: Writes an honest /llms.txt listing a site's key pages and what it is (and isn't). Use when asked for llms.txt. Keep it to minutes: it's cheap hygiene, not a proven citation lever.
 metadata:
   author: aroview
-  source: https://github.com/sunlitugc/aeo-skills
+  source: https://github.com/aroview/aeo-skills
   version: 1.0.0
 ---
 

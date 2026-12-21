@@ -3,7 +3,7 @@ name: bing-indexnow
 description: Verifies that key pages are indexed in Bing and sets up IndexNow so changed pages get recrawled fast. Use for AI search setups, since several AI assistants retrieve through Bing's index.
 metadata:
   author: aroview
-  source: https://github.com/sunlitugc/aeo-skills
+  source: https://github.com/aroview/aeo-skills
   version: 1.0.0
 ---
 

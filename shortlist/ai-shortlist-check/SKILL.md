@@ -3,7 +3,7 @@ name: ai-shortlist-check
 description: Asks ChatGPT (with web search) and Perplexity your buyer prompts and records who gets named, whether you're on the shortlist, and which pages the answers cite. Ships aeo/shortlist.md. Use for "does ChatGPT recommend us", "who does AI recommend for X", a free AI visibility check, or a baseline before AEO work.
 metadata:
   author: aroview
-  source: https://github.com/sunlitugc/aeo-skills
+  source: https://github.com/aroview/aeo-skills
   version: 1.0.0
 ---
 

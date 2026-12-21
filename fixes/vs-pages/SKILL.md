@@ -3,7 +3,7 @@ name: vs-pages
 description: Ships honest '<you> vs <competitor>' and 'best <category> for <audience>' pages with a sourced comparison table and a direct answer at the top. Use when AI compare prompts name competitors but not you, or for 'alternatives to <competitor>' prompts.
 metadata:
   author: aroview
-  source: https://github.com/sunlitugc/aeo-skills
+  source: https://github.com/aroview/aeo-skills
   version: 1.0.0
 ---
 

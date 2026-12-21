@@ -3,7 +3,7 @@ name: google-vs-ai-gap
 description: Finds the buyer prompts where a site ranks top 3 on Google but ChatGPT and Perplexity don't name it, and ships aeo/google-vs-ai-gap.md. Use when a SaaS ranks well on Google but gets few AI referrals, or the user asks "we're #1 on Google, why doesn't ChatGPT mention us?"
 metadata:
   author: aroview
-  source: https://github.com/sunlitugc/aeo-skills
+  source: https://github.com/aroview/aeo-skills
   version: 1.0.0
 ---
 

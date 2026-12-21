@@ -5,7 +5,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/sunlitugc/aeo-skills/stargazers"><img src="https://img.shields.io/github/stars/sunlitugc/aeo-skills?style=flat-square&logo=github&color=ffc93c" alt="GitHub Stars" /></a>
+  <a href="https://github.com/aroview/aeo-skills/stargazers"><img src="https://img.shields.io/github/stars/aroview/aeo-skills?style=flat-square&logo=github&color=ffc93c" alt="GitHub Stars" /></a>
   <a href="https://agentskills.io"><img src="https://img.shields.io/badge/spec-SKILL.md%20(Agent%20Skills)-3a2fe8?style=flat-square" alt="Agent Skills Specification" /></a>
   <a href="https://aroview.com/rank-check"><img src="https://img.shields.io/badge/free-ChatGPT%20rank%20check-0e1033?style=flat-square" alt="Free ChatGPT rank check" /></a>
   <a href="#license"><img src="https://img.shields.io/badge/license-MIT-zinc?style=flat-square" alt="MIT License" /></a>
@@ -37,22 +37,22 @@ These skills measure the AI shortlist and ship the fixes that get you onto it.
 
 ```bash
 # All 14 skills
-npx skills add sunlitugc/aeo-skills
+npx skills add aroview/aeo-skills
 
 # One skill
-npx skills add sunlitugc/aeo-skills --skill ai-shortlist-check
+npx skills add aroview/aeo-skills --skill ai-shortlist-check
 
 # List what's available
-npx skills add sunlitugc/aeo-skills --list
+npx skills add aroview/aeo-skills --list
 ```
 
 Each skill is a folder with one `SKILL.md` that follows the [Agent Skills specification](https://agentskills.io). The agent reads only the `name` and `description` at startup and opens the full file when your prompt matches.
 
 | Environment | Where `SKILL.md` lives | Install |
 | --- | --- | --- |
-| Claude Code | `.claude/skills/` or `~/.claude/skills/` | `npx skills add sunlitugc/aeo-skills -a claude-code` |
-| Cursor | `.cursor/skills/` or `.agents/skills/` | `npx skills add sunlitugc/aeo-skills -a cursor` |
-| Codex, OpenCode, Windsurf, Cline | `.agents/skills/` | `npx skills add sunlitugc/aeo-skills` |
+| Claude Code | `.claude/skills/` or `~/.claude/skills/` | `npx skills add aroview/aeo-skills -a claude-code` |
+| Cursor | `.cursor/skills/` or `.agents/skills/` | `npx skills add aroview/aeo-skills -a cursor` |
+| Codex, OpenCode, Windsurf, Cline | `.agents/skills/` | `npx skills add aroview/aeo-skills` |
 | ChatGPT, Claude.ai, Perplexity | Paste the Markdown | Copy any `SKILL.md` from this repo |
 
 ## What you get

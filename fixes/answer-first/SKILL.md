@@ -3,7 +3,7 @@ name: answer-first
 description: Rewrites a page so the direct answer to its one buyer question comes first (40-80 words before the first H2), with question-shaped headings each followed by its answer. Ships a PR. Use when a page ranks but isn't quoted by ChatGPT, Perplexity or AI Overviews.
 metadata:
   author: aroview
-  source: https://github.com/sunlitugc/aeo-skills
+  source: https://github.com/aroview/aeo-skills
   version: 1.0.0
 ---
 

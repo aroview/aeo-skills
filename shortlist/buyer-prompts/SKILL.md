@@ -3,7 +3,7 @@ name: buyer-prompts
 description: Writes the prompts real buyers type into ChatGPT, Perplexity, Gemini and Claude before they pick a SaaS tool, and saves them to aeo/prompts.txt. Use when the user asks "does ChatGPT recommend us?", wants to start AEO/GEO work, needs prompts to track AI visibility, or asks what buyers ask AI about their category.
 metadata:
   author: aroview
-  source: https://github.com/sunlitugc/aeo-skills
+  source: https://github.com/aroview/aeo-skills
   version: 1.0.0
 ---
 

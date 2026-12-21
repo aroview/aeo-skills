@@ -3,7 +3,7 @@ name: entity-statement
 description: Writes the one or two plain sentences that say what a company is, who it's for and where, and ships them consistently across homepage, about page, schema and profiles. Use when AI describes a company vaguely or wrongly, or as the first AEO fix.
 metadata:
   author: aroview
-  source: https://github.com/sunlitugc/aeo-skills
+  source: https://github.com/aroview/aeo-skills
   version: 1.0.0
 ---
 

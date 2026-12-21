@@ -3,7 +3,7 @@ name: ai-referrals-ga4
 description: Sets up a GA4 channel group (and matching Search Console/Bing checks) so visits and signups from ChatGPT, Perplexity, Gemini, Claude and Copilot show up as their own channel. Use at the start of AEO work to get a free baseline.
 metadata:
   author: aroview
-  source: https://github.com/sunlitugc/aeo-skills
+  source: https://github.com/aroview/aeo-skills
   version: 1.0.0
 ---
 

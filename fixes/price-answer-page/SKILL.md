@@ -3,7 +3,7 @@ name: price-answer-page
 description: Ships a pricing page (or section) that answers 'how much does <your category> cost?' in the first 40-80 words with real 'from' prices, so ChatGPT quotes your prices instead of your competitors'. Use when AI answers cost questions with other vendors' numbers, or a site says 'contact us for pricing'.
 metadata:
   author: aroview
-  source: https://github.com/sunlitugc/aeo-skills
+  source: https://github.com/aroview/aeo-skills
   version: 1.0.0
 ---
 

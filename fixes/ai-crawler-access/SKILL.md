@@ -3,7 +3,7 @@ name: ai-crawler-access
 description: Checks that AI search crawlers can actually fetch the site (robots.txt, CDN/WAF bot blocks, content in server HTML) and ships the fix as a PR. Use when a site is missing from AI answers, after a CDN change, or before any other AEO work.
 metadata:
   author: aroview
-  source: https://github.com/sunlitugc/aeo-skills
+  source: https://github.com/aroview/aeo-skills
   version: 1.0.0
 ---
 

@@ -3,7 +3,7 @@ name: aeo-schema
 description: Ships the structured data that helps AI identify a company and what it sells: Organization with sameAs, Product/SoftwareApplication, Person, Article, and FAQPage only where FAQs are visible. Use when auditing or adding schema for AI search.
 metadata:
   author: aroview
-  source: https://github.com/sunlitugc/aeo-skills
+  source: https://github.com/aroview/aeo-skills
   version: 1.0.0
 ---
 

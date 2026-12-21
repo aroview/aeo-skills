@@ -3,7 +3,7 @@ name: ai-brand-description
 description: Asks ChatGPT and Perplexity how they describe your company and your top competitors, then flags wrong, vague or outdated facts. Ships aeo/brand-description.md. Use when AI gets a company's category, pricing or audience wrong, or before rewriting positioning.
 metadata:
   author: aroview
-  source: https://github.com/sunlitugc/aeo-skills
+  source: https://github.com/aroview/aeo-skills
   version: 1.0.0
 ---
 
