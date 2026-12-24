@@ -4,7 +4,7 @@ description: Writes the prompts real buyers type into ChatGPT, Perplexity, Gemin
 metadata:
   author: aroview
   source: https://github.com/aroview/aeo-skills
-  version: 1.0.0
+  version: 1.1.0
 ---
 
 # Buyer Prompts: The Questions That Decide the AI Shortlist
@@ -50,4 +50,4 @@ brand|is <YourBrand> good for agencies with 20 clients?
 - Next step: run `ai-shortlist-check` on this file.
 
 ---
-**Want it done for you?** [Aroview](https://aroview.com) gets software companies to #1 on ChatGPT. Start with a [free ChatGPT rank check](https://aroview.com/rank-check).
+**Want it done for you?** [Aroview](https://aroview.com) gets software companies to #1 on ChatGPT. Start with a [free ChatGPT rank check](https://aroview.com/rank-check?src=skill-buyer-prompts).

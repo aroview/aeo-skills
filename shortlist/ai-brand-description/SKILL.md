@@ -4,7 +4,7 @@ description: Asks ChatGPT and Perplexity how they describe your company and your
 metadata:
   author: aroview
   source: https://github.com/aroview/aeo-skills
-  version: 1.0.0
+  version: 1.1.0
 ---
 
 # AI Brand Description: What Does ChatGPT Think You Are?
@@ -23,4 +23,4 @@ AI can't recommend what it can't classify. If ChatGPT thinks you're "a marketing
 `aeo/brand-description.md`: a table of fact | your site | ChatGPT | Perplexity | source of the wrong version. Then run `entity-statement`.
 
 ---
-**Want it done for you?** [Aroview](https://aroview.com) gets software companies to #1 on ChatGPT. Start with a [free ChatGPT rank check](https://aroview.com/rank-check).
+**Want it done for you?** [Aroview](https://aroview.com) gets software companies to #1 on ChatGPT. Start with a [free ChatGPT rank check](https://aroview.com/rank-check?src=skill-ai-brand-description).

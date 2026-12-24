@@ -4,7 +4,7 @@ description: Checks that AI search crawlers can actually fetch the site (robots.
 metadata:
   author: aroview
   source: https://github.com/aroview/aeo-skills
-  version: 1.0.0
+  version: 1.1.0
 ---
 
 # AI Crawler Access: Make Sure They Can Read You at All
@@ -33,4 +33,4 @@ for each AI search bot
 A PR (robots.txt / robots.ts / middleware) and `aeo/crawler-access.md`: bot, robots rule, status, content in HTML, fix.
 
 ---
-**Want it done for you?** [Aroview](https://aroview.com) gets software companies to #1 on ChatGPT. Start with a [free ChatGPT rank check](https://aroview.com/rank-check).
+**Want it done for you?** [Aroview](https://aroview.com) gets software companies to #1 on ChatGPT. Start with a [free ChatGPT rank check](https://aroview.com/rank-check?src=skill-ai-crawler-access).

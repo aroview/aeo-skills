@@ -4,7 +4,7 @@ description: Rewrites a page so the direct answer to its one buyer question come
 metadata:
   author: aroview
   source: https://github.com/aroview/aeo-skills
-  version: 1.0.0
+  version: 1.1.0
 ---
 
 # Answer First: Give the AI a Passage to Lift
@@ -32,4 +32,4 @@ page
 - Prices, performance and legal claims carry a source and a checked date.
 
 ---
-**Want it done for you?** [Aroview](https://aroview.com) gets software companies to #1 on ChatGPT. Start with a [free ChatGPT rank check](https://aroview.com/rank-check).
+**Want it done for you?** [Aroview](https://aroview.com) gets software companies to #1 on ChatGPT. Start with a [free ChatGPT rank check](https://aroview.com/rank-check?src=skill-answer-first).

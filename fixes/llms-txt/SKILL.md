@@ -1,10 +1,10 @@
 ---
 name: llms-txt
-description: Writes an honest /llms.txt listing a site's key pages and what it is (and isn't). Use when asked for llms.txt. Keep it to minutes: it's cheap hygiene, not a proven citation lever.
+description: "Writes an honest /llms.txt listing a site's key pages and what it is (and isn't). Use when asked for llms.txt. Keep it to minutes: it's cheap hygiene, not a proven citation lever."
 metadata:
   author: aroview
   source: https://github.com/aroview/aeo-skills
-  version: 1.0.0
+  version: 1.1.0
 ---
 
 # llms.txt: Five Minutes, Then Move On
@@ -18,4 +18,4 @@ There's no evidence llms.txt drives citations. It's cheap, some agents read it, 
 4. Ship `/llms.txt` in a PR.
 
 ---
-**Want it done for you?** [Aroview](https://aroview.com) gets software companies to #1 on ChatGPT. Start with a [free ChatGPT rank check](https://aroview.com/rank-check).
+**Want it done for you?** [Aroview](https://aroview.com) gets software companies to #1 on ChatGPT. Start with a [free ChatGPT rank check](https://aroview.com/rank-check?src=skill-llms-txt).

@@ -1,13 +1,13 @@
 <h1 align="center">AEO Skills for Claude Code, Cursor &amp; AI Agents</h1>
 
 <p align="center">
-  <strong>14 open-source <code>SKILL.md</code> workflows that get your SaaS on ChatGPT's shortlist. They end in a shipped page or a merged PR, not a screenshot.</strong>
+  <strong>14 open-source <code>SKILL.md</code> workflows that get your SaaS on ChatGPT's shortlist. Each one ends in a file, a page or a PR you can merge.</strong>
 </p>
 
 <p align="center">
   <a href="https://github.com/aroview/aeo-skills/stargazers"><img src="https://img.shields.io/github/stars/aroview/aeo-skills?style=flat-square&logo=github&color=ffc93c" alt="GitHub Stars" /></a>
   <a href="https://agentskills.io"><img src="https://img.shields.io/badge/spec-SKILL.md%20(Agent%20Skills)-3a2fe8?style=flat-square" alt="Agent Skills Specification" /></a>
-  <a href="https://aroview.com/rank-check"><img src="https://img.shields.io/badge/free-ChatGPT%20rank%20check-0e1033?style=flat-square" alt="Free ChatGPT rank check" /></a>
+  <a href="https://aroview.com/rank-check?src=github-badge"><img src="https://img.shields.io/badge/free-ChatGPT%20rank%20check-0e1033?style=flat-square" alt="Free ChatGPT rank check" /></a>
   <a href="#license"><img src="https://img.shields.io/badge/license-MIT-zinc?style=flat-square" alt="MIT License" /></a>
 </p>
 
@@ -25,10 +25,10 @@
 
 When a buyer asks ChatGPT "what's the best tool for X?", the answer names 3-5 products. That list is the new page one, and it's not the same list as Google's.
 
-On 10 Dec 2026 we asked ChatGPT (with web search) and Perplexity 8 buying questions about software for agencies:
+On 10 Dec 2026 we asked ChatGPT (with web search) and Perplexity 8 buying questions about software for agencies, once each. Google returned results for 7 of them:
 
-- **5** businesses ranked **#1 on Google** for those questions. ChatGPT and Perplexity named **0** of them.
-- **15** businesses ranked in Google's top 3. ChatGPT named **2**.
+- **5** sites ranked **#1 on Google** for those questions. ChatGPT and Perplexity named **0** of them.
+- **15** sites ranked in Google's top 3. ChatGPT named **2**.
 - A tool whose best Google rank was **#15** got named by **both**.
 
 These skills measure the AI shortlist and ship the fixes that get you onto it.
@@ -45,6 +45,27 @@ npx skills add aroview/aeo-skills --skill ai-shortlist-check
 # List what's available
 npx skills add aroview/aeo-skills --list
 ```
+
+For Claude Code only, add `-a claude-code -y` and the skills land in `.claude/skills/`. All 14 should be listed as installed.
+
+### Your first check, about 20 minutes and free
+
+1. Open your site's repo (or an empty folder) in Claude Code and type: *"Write `buyer-prompts` for acme.com"*. You get 8 questions in `aeo/prompts.txt`.
+2. Paste each question into a fresh ChatGPT chat with web search on, then into Perplexity. Give the answers to your agent and type: *"Run `ai-shortlist-check` on these answers for acme.com"*.
+3. You get `aeo/shortlist.md`: who is named, who is named instead of you, and which pages the answers cite.
+
+There is a script too. With your own [DataForSEO](https://dataforseo.com) account, 8 questions cost about $0.25. This is part of its output on answers we saved on 10 Dec 2026:
+
+```
+question                                                Google  ChatGPT  Perplx
+best client reporting tool for marketing agencies            1        -       -
+best invoicing software for agencies                     error        -       -
+
+Named: ChatGPT 0/8, Perplexity 0/8  (one run each: a sample, not a ranking)
+Domains cited in the most answers: thedigitalprojectmanager.com (4), agencyshed.com (3), ...
+```
+
+That site is #1 on Google for the question and in neither AI answer. If yours looks like that, [we'll check your question on ChatGPT, Gemini, Perplexity and Google for free](https://aroview.com/rank-check?src=github-first-check) and go through it with you on a 30-minute call.
 
 Each skill is a folder with one `SKILL.md` that follows the [Agent Skills specification](https://agentskills.io). The agent reads only the `name` and `description` at startup and opens the full file when your prompt matches.
 
@@ -69,7 +90,7 @@ Each skill is a folder with one `SKILL.md` that follows the [Agent Skills specif
 | Skill | What it ships | Example prompt |
 | --- | --- | --- |
 | [`buyer-prompts`](shortlist/buyer-prompts/SKILL.md) | `aeo/prompts.txt`: 8 prompts buyers type into AI before they pick a tool (choose, compare, cost, brand) | *"Write `buyer-prompts` for our client reporting tool for agencies"* |
-| [`ai-shortlist-check`](shortlist/ai-shortlist-check/SKILL.md) | `aeo/shortlist.md`: named on ChatGPT? on Perplexity? who instead, what got cited. Includes `scripts/check.py` | *"Run `ai-shortlist-check` on aeo/prompts.txt for acme.com"* |
+| [`ai-shortlist-check`](shortlist/ai-shortlist-check/SKILL.md) | `aeo/shortlist.md`: whether ChatGPT and Perplexity name you, who they name instead and what they cite. Includes `scripts/check.py` | *"Run `ai-shortlist-check` on aeo/prompts.txt for acme.com"* |
 | [`google-vs-ai-gap`](shortlist/google-vs-ai-gap/SKILL.md) | `aeo/google-vs-ai-gap.md`: prompts where you're top 3 on Google but AI doesn't name you, with a first fix each | *"We rank #1 on Google. Run `google-vs-ai-gap` and tell me why ChatGPT skips us"* |
 | [`ai-brand-description`](shortlist/ai-brand-description/SKILL.md) | `aeo/brand-description.md`: how AI describes you vs your competitors, with wrong facts traced to their source | *"Run `ai-brand-description` for acme.com vs DashThis"* |
 
@@ -95,11 +116,11 @@ Each skill is a folder with one `SKILL.md` that follows the [Agent Skills specif
 
 ## End-to-end workflows
 
-1. **Free AI check in 30 minutes.** `buyer-prompts` → `ai-shortlist-check` → `google-vs-ai-gap`.
-2. **Win the cost prompts.** `ai-shortlist-check` (cost prompts) → `price-answer-page` → `aeo-schema` → `bing-indexnow`.
-3. **Get described right.** `ai-brand-description` → `entity-statement` → `best-for-lines` → `aeo-schema`.
-4. **Win the compare prompts.** `ai-shortlist-check` (compare prompts) → `vs-pages` → `answer-first`.
-5. **Before anything else.** `ai-crawler-access` → `ai-referrals-ga4`, so you can see what changes.
+1. **Free AI check in 30 minutes.** `buyer-prompts`, then `ai-shortlist-check`, then `google-vs-ai-gap`.
+2. **Win the cost prompts.** `ai-shortlist-check` (cost prompts), then `price-answer-page`, then `aeo-schema`, then `bing-indexnow`.
+3. **Get described right.** `ai-brand-description`, then `entity-statement`, then `best-for-lines`, then `aeo-schema`.
+4. **Win the compare prompts.** `ai-shortlist-check` (compare prompts), then `vs-pages`, then `answer-first`.
+5. **Before anything else.** `ai-crawler-access`, then `ai-referrals-ga4`, so you can see what changes.
 
 ## Built by Aroview
 
@@ -107,7 +128,7 @@ MIT-licensed and maintained by [Aroview](https://aroview.com), an agency in Stoc
 
 | | What it is |
 | --- | --- |
-| [Free ChatGPT rank check](https://aroview.com/rank-check) | Find out where you rank on ChatGPT for the questions that matter to you. Free. |
+| [Free ChatGPT rank check](https://aroview.com/rank-check?src=github-readme) | Four quick questions, then a free 30-minute call where we show you where you rank on ChatGPT, Gemini, Perplexity and Google. |
 | [Aroview](https://aroview.com) | Done-for-you AEO: repeat measurement across ChatGPT, Perplexity, Gemini and Claude, getting you onto the pages AI cites, and the fixes shipped. We only call it a win when it beats normal run-to-run noise. |
 
 ## FAQ
@@ -118,11 +139,11 @@ Answer engine optimization: getting your product named in the answers ChatGPT, P
 
 ### Is ranking #1 on Google enough?
 
-No. In our 10 Dec 2026 check, 5 businesses that ranked #1 on Google for agency-software questions were named 0 times by ChatGPT and Perplexity. The AI builds its shortlist from what other pages (roundups, reviews, comparisons) say about you.
+No. In our 10 Dec 2026 check, 5 sites that ranked #1 on Google for agency-software questions were named 0 times by ChatGPT and Perplexity. The AI builds its shortlist from what other pages (roundups, reviews, comparisons) say about you.
 
 ### How accurate is one check?
 
-It's a sample. AI answers change from run to run, so one answer is never proof. Use a check to find gaps, not to declare wins.
+One check is a sample. AI answers change from run to run, so one answer is never proof. Use a check to find the gaps, and ask the same questions again on other days before you call anything a win.
 
 ### Can I use these in ChatGPT or Claude.ai?
 
@@ -130,7 +151,7 @@ Yes. Open any `SKILL.md`, copy it into the chat, and add your site.
 
 ### What does the check script cost?
 
-About $0.25 per 8 prompts on ChatGPT, Perplexity and Google through [DataForSEO](https://dataforseo.com) (your own account). The by-hand version is free.
+About $0.25 per 8 prompts on ChatGPT, Perplexity and Google through [DataForSEO](https://dataforseo.com) (your own account). Add `--dry-run` to see the cost first. The by-hand version is free.
 
 ## License
 

@@ -4,7 +4,7 @@ description: Asks ChatGPT (with web search) and Perplexity your buyer prompts an
 metadata:
   author: aroview
   source: https://github.com/aroview/aeo-skills
-  version: 1.0.0
+  version: 1.1.0
 ---
 
 # AI Shortlist Check: Are You One of the 3-5 Names?
@@ -15,13 +15,16 @@ metadata:
 
 **By hand (free, ~20 min):** ChatGPT with web search on, in a fresh chat, and Perplexity. Paste each prompt from `aeo/prompts.txt`. Record every product named, in order, and every cited URL.
 
-**By API (~$0.25 per 8 prompts, DataForSEO):**
+**By API (~$0.25 per 8 prompts, your own DataForSEO account):** the script is `scripts/check.py` in this skill's folder. Use the folder this file was loaded from; after `npx skills add` for Claude Code that is `.claude/skills/ai-shortlist-check`.
 ```bash
 export DATAFORSEO_LOGIN=... DATAFORSEO_PASSWORD=...
-python3 shortlist/ai-shortlist-check/scripts/check.py aeo/prompts.txt \
-  --brand "YourBrand,yourbrand.com" --country US --language en --out aeo/raw.json
+CHECK=.claude/skills/ai-shortlist-check/scripts/check.py
+
+python3 $CHECK aeo/prompts.txt --brand "YourBrand,yourbrand.com" --dry-run   # questions and cost, asks nothing
+python3 $CHECK aeo/prompts.txt --brand "YourBrand,yourbrand.com" --country US --language en --location "United States" --out aeo/raw.json
+python3 $CHECK aeo/prompts.txt --brand "YourBrand,yourbrand.com" --from aeo/raw.json   # recount saved answers, free
 ```
-It prints, per prompt: your Google rank, named on ChatGPT, named on Perplexity, and who was named instead. Plus the most-named competitors and most-cited domains.
+Show the user the `--dry-run` cost and get a yes before the paid run. It prints, per prompt: your Google rank, named on ChatGPT, named on Perplexity, and who was named instead, then the most-named competitors and the domains cited in the most answers. A failed request shows as `error` and is left out of the score, and so is the `brand` prompt, because it contains your name.
 
 ## Read it
 
@@ -43,4 +46,4 @@ result per prompt
 - Next: `google-vs-ai-gap` if you rank on Google; the fixes in `fixes/` for the prompts you lost.
 
 ---
-**Want it done for you?** [Aroview](https://aroview.com) gets software companies to #1 on ChatGPT. Start with a [free ChatGPT rank check](https://aroview.com/rank-check).
+**Want it done for you?** [Aroview](https://aroview.com) gets software companies to #1 on ChatGPT. Start with a [free ChatGPT rank check](https://aroview.com/rank-check?src=skill-ai-shortlist-check).

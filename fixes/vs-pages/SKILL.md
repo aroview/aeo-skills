@@ -4,7 +4,7 @@ description: Ships honest '<you> vs <competitor>' and 'best <category> for <audi
 metadata:
   author: aroview
   source: https://github.com/aroview/aeo-skills
-  version: 1.0.0
+  version: 1.1.0
 ---
 
 # Vs Pages: Win the Compare Prompts
@@ -33,4 +33,4 @@ draft page
 - Re-check competitor prices before you update the page date.
 
 ---
-**Want it done for you?** [Aroview](https://aroview.com) gets software companies to #1 on ChatGPT. Start with a [free ChatGPT rank check](https://aroview.com/rank-check).
+**Want it done for you?** [Aroview](https://aroview.com) gets software companies to #1 on ChatGPT. Start with a [free ChatGPT rank check](https://aroview.com/rank-check?src=skill-vs-pages).

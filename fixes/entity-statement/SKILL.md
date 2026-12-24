@@ -4,7 +4,7 @@ description: Writes the one or two plain sentences that say what a company is, w
 metadata:
   author: aroview
   source: https://github.com/aroview/aeo-skills
-  version: 1.0.0
+  version: 1.1.0
 ---
 
 # Entity Statement: Be Easy to Classify
@@ -26,4 +26,4 @@ A PR with the statement on homepage, about page and schema, plus a list of off-s
 - No slogan inside the statement. Keep the slogan next to it.
 
 ---
-**Want it done for you?** [Aroview](https://aroview.com) gets software companies to #1 on ChatGPT. Start with a [free ChatGPT rank check](https://aroview.com/rank-check).
+**Want it done for you?** [Aroview](https://aroview.com) gets software companies to #1 on ChatGPT. Start with a [free ChatGPT rank check](https://aroview.com/rank-check?src=skill-entity-statement).

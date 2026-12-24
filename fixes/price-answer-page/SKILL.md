@@ -4,7 +4,7 @@ description: Ships a pricing page (or section) that answers 'how much does <your
 metadata:
   author: aroview
   source: https://github.com/aroview/aeo-skills
-  version: 1.0.0
+  version: 1.1.0
 ---
 
 # Price Answer Page: Stop ChatGPT Quoting Your Competitors' Prices
@@ -37,4 +37,4 @@ A PR on the pricing route (or a new `/pricing`) with the answer block, table, qu
 - Real, current prices only. Never publish a number you won't honour.
 
 ---
-**Want it done for you?** [Aroview](https://aroview.com) gets software companies to #1 on ChatGPT. Start with a [free ChatGPT rank check](https://aroview.com/rank-check).
+**Want it done for you?** [Aroview](https://aroview.com) gets software companies to #1 on ChatGPT. Start with a [free ChatGPT rank check](https://aroview.com/rank-check?src=skill-price-answer-page).

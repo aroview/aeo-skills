@@ -1,10 +1,10 @@
 ---
 name: best-for-lines
-description: Writes one plain 'best for' line for the product and puts it everywhere AI reads it: homepage, pricing, comparison pages, schema, profiles. Ships a PR plus aeo/best-for.md. Use when AI shortlists name competitors 'for agencies' or 'for startups' but not you, or when positioning is vague.
+description: "Writes one plain 'best for' line for the product and puts it everywhere AI reads it: homepage, pricing, comparison pages, schema, profiles. Ships a PR plus aeo/best-for.md. Use when AI shortlists name competitors 'for agencies' or 'for startups' but not you, or when positioning is vague."
 metadata:
   author: aroview
   source: https://github.com/aroview/aeo-skills
-  version: 1.0.0
+  version: 1.1.0
 ---
 
 # Best-For Lines: The Sentence AI Quotes When It Recommends You
@@ -31,4 +31,4 @@ candidate line
 `aeo/best-for.md` (the line, where it lives, competitor lines) and a PR placing it on site.
 
 ---
-**Want it done for you?** [Aroview](https://aroview.com) gets software companies to #1 on ChatGPT. Start with a [free ChatGPT rank check](https://aroview.com/rank-check).
+**Want it done for you?** [Aroview](https://aroview.com) gets software companies to #1 on ChatGPT. Start with a [free ChatGPT rank check](https://aroview.com/rank-check?src=skill-best-for-lines).

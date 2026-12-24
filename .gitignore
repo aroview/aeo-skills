@@ -2,3 +2,4 @@
 results.json
 *.pyc
 __pycache__/
+aeo/raw.json

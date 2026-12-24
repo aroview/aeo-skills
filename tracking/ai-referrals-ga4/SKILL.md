@@ -4,7 +4,7 @@ description: Sets up a GA4 channel group (and matching Search Console/Bing check
 metadata:
   author: aroview
   source: https://github.com/aroview/aeo-skills
-  version: 1.0.0
+  version: 1.1.0
 ---
 
 # AI Referrals in GA4: See the Traffic You Already Get
@@ -23,4 +23,4 @@ metadata:
 - These are your own analytics numbers. Keep them separate from measured AI answers.
 
 ---
-**Want it done for you?** [Aroview](https://aroview.com) gets software companies to #1 on ChatGPT. Start with a [free ChatGPT rank check](https://aroview.com/rank-check).
+**Want it done for you?** [Aroview](https://aroview.com) gets software companies to #1 on ChatGPT. Start with a [free ChatGPT rank check](https://aroview.com/rank-check?src=skill-ai-referrals-ga4).

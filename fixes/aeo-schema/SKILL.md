@@ -1,10 +1,10 @@
 ---
 name: aeo-schema
-description: Ships the structured data that helps AI identify a company and what it sells: Organization with sameAs, Product/SoftwareApplication, Person, Article, and FAQPage only where FAQs are visible. Use when auditing or adding schema for AI search.
+description: "Ships the structured data that helps AI identify a company and what it sells: Organization with sameAs, Product/SoftwareApplication, Person, Article, and FAQPage only where FAQs are visible. Use when auditing or adding schema for AI search."
 metadata:
   author: aroview
   source: https://github.com/aroview/aeo-skills
-  version: 1.0.0
+  version: 1.1.0
 ---
 
 # AEO Schema: An Unambiguous Record of Who You Are
@@ -23,4 +23,4 @@ metadata:
 - Schema states only facts the page states. No fake reviews or ratings.
 
 ---
-**Want it done for you?** [Aroview](https://aroview.com) gets software companies to #1 on ChatGPT. Start with a [free ChatGPT rank check](https://aroview.com/rank-check).
+**Want it done for you?** [Aroview](https://aroview.com) gets software companies to #1 on ChatGPT. Start with a [free ChatGPT rank check](https://aroview.com/rank-check?src=skill-aeo-schema).
