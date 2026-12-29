@@ -65,7 +65,7 @@ Named: ChatGPT 0/8, Perplexity 0/8  (one run each: a sample, not a ranking)
 Domains cited in the most answers: thedigitalprojectmanager.com (4), agencyshed.com (3), ...
 ```
 
-That site is #1 on Google for the question and in neither AI answer. If yours looks like that, [we'll check your question on ChatGPT, Gemini, Perplexity and Google for free](https://aroview.com/rank-check?src=github-first-check) and go through it with you on a 30-minute call.
+That site is #1 on Google for the question and in neither AI answer. If yours looks like that, [we'll check your question on ChatGPT, Gemini, Perplexity and Google for free](https://aroview.com/rank-check?src=github-first-check). It’s four questions, and if your answers fit we go through the result with you on a 30-minute call.
 
 Each skill is a folder with one `SKILL.md` that follows the [Agent Skills specification](https://agentskills.io). The agent reads only the `name` and `description` at startup and opens the full file when your prompt matches.
 
@@ -128,7 +128,7 @@ MIT-licensed and maintained by [Aroview](https://aroview.com), an agency in Stoc
 
 | | What it is |
 | --- | --- |
-| [Free ChatGPT rank check](https://aroview.com/rank-check?src=github-readme) | Four quick questions, then a free 30-minute call where we show you where you rank on ChatGPT, Gemini, Perplexity and Google. |
+| [Free ChatGPT rank check](https://aroview.com/rank-check?src=github-readme) | Four quick questions and, if your answers fit, a free 30-minute call where we show you where you rank on ChatGPT, Gemini, Perplexity and Google. |
 | [Aroview](https://aroview.com) | Done-for-you AEO: repeat measurement across ChatGPT, Perplexity, Gemini and Claude, getting you onto the pages AI cites, and the fixes shipped. We only call it a win when it beats normal run-to-run noise. |
 
 ## FAQ
