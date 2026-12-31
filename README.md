@@ -1,7 +1,7 @@
 <h1 align="center">AEO Skills for Claude Code, Cursor &amp; AI Agents</h1>
 
 <p align="center">
-  <strong>14 open-source <code>SKILL.md</code> workflows that get your SaaS on ChatGPT's shortlist. Each one ends in a file, a page or a PR you can merge.</strong>
+  <strong>19 open-source <code>SKILL.md</code> workflows that get your SaaS on ChatGPT's shortlist. Each one ends in a file, a page or a PR you can merge.</strong>
 </p>
 
 <p align="center">
@@ -13,7 +13,7 @@
 
 <p align="center">
   <a href="#install">Install</a> ·
-  <a href="#all-14-aeo-skills">Skills</a> ·
+  <a href="#all-19-aeo-skills">Skills</a> ·
   <a href="#end-to-end-workflows">Workflows</a> ·
   <a href="#built-by-aroview">Built by Aroview</a> ·
   <a href="#faq">FAQ</a>
@@ -36,7 +36,7 @@ These skills measure the AI shortlist and ship the fixes that get you onto it.
 ## Install
 
 ```bash
-# All 14 skills
+# All 19 skills
 npx skills add aroview/aeo-skills
 
 # One skill
@@ -46,7 +46,7 @@ npx skills add aroview/aeo-skills --skill ai-shortlist-check
 npx skills add aroview/aeo-skills --list
 ```
 
-For Claude Code only, add `-a claude-code -y` and the skills land in `.claude/skills/`. All 14 should be listed as installed.
+For Claude Code only, add `-a claude-code -y` and the skills land in `.claude/skills/`. All 19 should be listed as installed.
 
 ### Your first check, about 20 minutes and free
 
@@ -83,7 +83,7 @@ Each skill is a folder with one `SKILL.md` that follows the [Agent Skills specif
 - **Fixes you can merge:** a price page AI can quote, one "best for" line everywhere, honest vs pages, a plain entity statement, answer-first rewrites, AI crawler access, schema.
 - **Free tracking:** AI referrals as their own GA4 channel, Bing indexing and IndexNow.
 
-## All 14 AEO skills
+## All 19 AEO skills
 
 ### Find out where you stand
 
@@ -91,6 +91,8 @@ Each skill is a folder with one `SKILL.md` that follows the [Agent Skills specif
 | --- | --- | --- |
 | [`buyer-prompts`](shortlist/buyer-prompts/SKILL.md) | `aeo/prompts.txt`: 8 prompts buyers type into AI before they pick a tool (choose, compare, cost, brand) | *"Write `buyer-prompts` for our client reporting tool for agencies"* |
 | [`ai-shortlist-check`](shortlist/ai-shortlist-check/SKILL.md) | `aeo/shortlist.md`: whether ChatGPT and Perplexity name you, who they name instead and what they cite. Includes `scripts/check.py` | *"Run `ai-shortlist-check` on aeo/prompts.txt for acme.com"* |
+| [`persona-shortlist-check`](shortlist/persona-shortlist-check/SKILL.md) | `aeo/persona-shortlist.md`: neutral vs ICP-segmented checks (budget, team size, stack) separating Recommended % from Cited % | *"Run `persona-shortlist-check` for SMB agencies vs enterprise buyers"* |
+| [`query-fanout`](shortlist/query-fanout/SKILL.md) | `aeo/fanout-map.md`: expands money keywords into AI fan-out sub-queries, maps gaps against H2/H3s and GSC query spikes | *"Run `query-fanout` on our pricing and comparison pages"* |
 | [`google-vs-ai-gap`](shortlist/google-vs-ai-gap/SKILL.md) | `aeo/google-vs-ai-gap.md`: prompts where you're top 3 on Google but AI doesn't name you, with a first fix each | *"We rank #1 on Google. Run `google-vs-ai-gap` and tell me why ChatGPT skips us"* |
 | [`ai-brand-description`](shortlist/ai-brand-description/SKILL.md) | `aeo/brand-description.md`: how AI describes you vs your competitors, with wrong facts traced to their source | *"Run `ai-brand-description` for acme.com vs DashThis"* |
 
@@ -98,6 +100,9 @@ Each skill is a folder with one `SKILL.md` that follows the [Agent Skills specif
 
 | Skill | What it ships | Example prompt |
 | --- | --- | --- |
+| [`seed-citation-outreach`](fixes/seed-citation-outreach/SKILL.md) | `aeo/seed-outreach.md`: qualifies third-party listicles with ≥20% fan-out coverage, finds contacts, drafts tailored editorial pitches | *"Run `seed-citation-outreach` on our shortlist citations"* |
+| [`internal-link-equity`](fixes/internal-link-equity/SKILL.md) | `aeo/internal-links.md` + optional PR: finds orphans, trims dilution hubs, routes intent+volume contextual links to money pages | *"Run `internal-link-equity` and fix links to our pricing and vs pages"* |
+| [`content-pruning-cwv`](fixes/content-pruning-cwv/SKILL.md) | `aeo/prune-and-cwv.md`: buckets URLs into Keep/Improve/Merge/Noindex/410 from GSC, checks CWV, plans free-tool link magnets | *"Run `content-pruning-cwv` using our GSC export"* |
 | [`price-answer-page`](fixes/price-answer-page/SKILL.md) | A PR: pricing page with a 40-80 word "from" answer, a plain table and question headings, so AI quotes your prices, not a competitor's | *"ChatGPT quotes our competitors' prices. Ship a `price-answer-page`"* |
 | [`best-for-lines`](fixes/best-for-lines/SKILL.md) | `aeo/best-for.md` + a PR: one "best for <buyer> who <job>" line on homepage, pricing, schema and profiles | *"Write our `best-for-lines` and put them on the site"* |
 | [`vs-pages`](fixes/vs-pages/SKILL.md) | A PR: honest `/vs/<competitor>` pages with a sourced table and a direct answer up top | *"Ship `vs-pages` for us vs AgencyAnalytics"* |
