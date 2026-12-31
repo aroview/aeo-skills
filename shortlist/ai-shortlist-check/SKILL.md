@@ -43,7 +43,7 @@ result per prompt
 ## Rules
 - One answer is a sample, not a ranking. Answers change from run to run, so never call a single run a win or a loss. Serious tracking needs repeat runs across engines.
 - Every number gets the engine, date, country and sample size next to it.
-- Next: `google-vs-ai-gap` if you rank on Google; the fixes in `fixes/` for the prompts you lost.
+- Next: `google-vs-ai-gap` if you rank on Google; for the prompts you lost, see the note at the end.
 
 ---
-**Want it done for you?** [Aroview](https://aroview.com) gets software companies to #1 on ChatGPT. Start with a [free ChatGPT rank check](https://aroview.com/rank-check?src=skill-ai-shortlist-check).
+**Want the fixes?** Finding the gap is free and closing it is what we sell. Our [price and facts check](https://aroview.com/price-check?src=skill-ai-shortlist-check) costs $290: we ask ChatGPT and Google AI Mode 48 times what you charge and send you each wrong price with the page it came from and the wording we'd use to correct it. For the whole job, [Aroview](https://aroview.com/?src=skill-ai-shortlist-check) does it for you.

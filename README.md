@@ -1,7 +1,7 @@
 <h1 align="center">AEO Skills for Claude Code, Cursor &amp; AI Agents</h1>
 
 <p align="center">
-  <strong>19 open-source <code>SKILL.md</code> workflows that get your SaaS on ChatGPT's shortlist. Each one ends in a file, a page or a PR you can merge.</strong>
+  <strong>8 open-source <code>SKILL.md</code> workflows that show whether ChatGPT puts your SaaS on its shortlist, who it names instead and why.</strong>
 </p>
 
 <p align="center">
@@ -13,8 +13,8 @@
 
 <p align="center">
   <a href="#install">Install</a> ·
-  <a href="#all-19-aeo-skills">Skills</a> ·
-  <a href="#end-to-end-workflows">Workflows</a> ·
+  <a href="#all-8-aeo-skills">Skills</a> ·
+  <a href="#the-fixes">The fixes</a> ·
   <a href="#built-by-aroview">Built by Aroview</a> ·
   <a href="#faq">FAQ</a>
 </p>
@@ -31,12 +31,12 @@ On 10 Dec 2026 we asked ChatGPT (with web search) and Perplexity 8 buying questi
 - **15** sites ranked in Google's top 3. ChatGPT named **2**.
 - A tool whose best Google rank was **#15** got named by **both**.
 
-These skills measure the AI shortlist and ship the fixes that get you onto it.
+These skills measure the AI shortlist and show where you're missing from it.
 
 ## Install
 
 ```bash
-# All 19 skills
+# All 8 skills
 npx skills add aroview/aeo-skills
 
 # One skill
@@ -46,7 +46,7 @@ npx skills add aroview/aeo-skills --skill ai-shortlist-check
 npx skills add aroview/aeo-skills --list
 ```
 
-For Claude Code only, add `-a claude-code -y` and the skills land in `.claude/skills/`. All 19 should be listed as installed.
+For Claude Code only, add `-a claude-code -y` and the skills land in `.claude/skills/`. All 8 should be listed as installed.
 
 ### Your first check, about 20 minutes and free
 
@@ -79,11 +79,10 @@ Each skill is a folder with one `SKILL.md` that follows the [Agent Skills specif
 ## What you get
 
 - **A real shortlist check:** your buyer prompts on ChatGPT and Perplexity, who gets named instead of you, and which pages the answers cite. By hand for free, or about $0.25 per 8 prompts with the included DataForSEO script.
-- **The Google vs AI gap:** the prompts where you rank on Google but AI skips you. Usually the fastest wins.
-- **Fixes you can merge:** a price page AI can quote, one "best for" line everywhere, honest vs pages, a plain entity statement, answer-first rewrites, AI crawler access, schema.
+- **The Google vs AI gap:** the prompts where you rank on Google but AI skips you, with the likely cause of each.
 - **Free tracking:** AI referrals as their own GA4 channel, Bing indexing and IndexNow.
 
-## All 19 AEO skills
+## All 8 AEO skills
 
 ### Find out where you stand
 
@@ -96,22 +95,6 @@ Each skill is a folder with one `SKILL.md` that follows the [Agent Skills specif
 | [`google-vs-ai-gap`](shortlist/google-vs-ai-gap/SKILL.md) | `aeo/google-vs-ai-gap.md`: prompts where you're top 3 on Google but AI doesn't name you, with a first fix each | *"We rank #1 on Google. Run `google-vs-ai-gap` and tell me why ChatGPT skips us"* |
 | [`ai-brand-description`](shortlist/ai-brand-description/SKILL.md) | `aeo/brand-description.md`: how AI describes you vs your competitors, with wrong facts traced to their source | *"Run `ai-brand-description` for acme.com vs DashThis"* |
 
-### Ship the fixes
-
-| Skill | What it ships | Example prompt |
-| --- | --- | --- |
-| [`seed-citation-outreach`](fixes/seed-citation-outreach/SKILL.md) | `aeo/seed-outreach.md`: qualifies third-party listicles with ≥20% fan-out coverage, finds contacts, drafts tailored editorial pitches | *"Run `seed-citation-outreach` on our shortlist citations"* |
-| [`internal-link-equity`](fixes/internal-link-equity/SKILL.md) | `aeo/internal-links.md` + optional PR: finds orphans, trims dilution hubs, routes intent+volume contextual links to money pages | *"Run `internal-link-equity` and fix links to our pricing and vs pages"* |
-| [`content-pruning-cwv`](fixes/content-pruning-cwv/SKILL.md) | `aeo/prune-and-cwv.md`: buckets URLs into Keep/Improve/Merge/Noindex/410 from GSC, checks CWV, plans free-tool link magnets | *"Run `content-pruning-cwv` using our GSC export"* |
-| [`price-answer-page`](fixes/price-answer-page/SKILL.md) | A PR: pricing page with a 40-80 word "from" answer, a plain table and question headings, so AI quotes your prices, not a competitor's | *"ChatGPT quotes our competitors' prices. Ship a `price-answer-page`"* |
-| [`best-for-lines`](fixes/best-for-lines/SKILL.md) | `aeo/best-for.md` + a PR: one "best for <buyer> who <job>" line on homepage, pricing, schema and profiles | *"Write our `best-for-lines` and put them on the site"* |
-| [`vs-pages`](fixes/vs-pages/SKILL.md) | A PR: honest `/vs/<competitor>` pages with a sourced table and a direct answer up top | *"Ship `vs-pages` for us vs AgencyAnalytics"* |
-| [`entity-statement`](fixes/entity-statement/SKILL.md) | A PR: one plain sentence of what you are, who for, where, the same everywhere | *"AI calls us an analytics platform. Fix our `entity-statement`"* |
-| [`answer-first`](fixes/answer-first/SKILL.md) | A PR: the page's answer in the first 40-80 words, question headings, one table | *"Run `answer-first` on /blog/best-reporting-tools"* |
-| [`ai-crawler-access`](fixes/ai-crawler-access/SKILL.md) | A PR + `aeo/crawler-access.md`: robots rules, CDN/WAF blocks, content in server HTML, per AI bot | *"Check `ai-crawler-access` for our site and fix what blocks OAI-SearchBot"* |
-| [`aeo-schema`](fixes/aeo-schema/SKILL.md) | A PR: Organization with sameAs, SoftwareApplication, Person, FAQPage only where visible | *"Add `aeo-schema` to the homepage and pricing page"* |
-| [`llms-txt`](fixes/llms-txt/SKILL.md) | A PR: an honest `/llms.txt` in five minutes (hygiene, not a ranking lever) | *"Write our `llms-txt`"* |
-
 ### Track it (free data)
 
 | Skill | What it ships | Example prompt |
@@ -119,13 +102,13 @@ Each skill is a folder with one `SKILL.md` that follows the [Agent Skills specif
 | [`ai-referrals-ga4`](tracking/ai-referrals-ga4/SKILL.md) | A GA4 "AI assistants" channel group + `aeo/baseline.md` before any fix ships | *"Set up `ai-referrals-ga4` so we can see ChatGPT signups"* |
 | [`bing-indexnow`](tracking/bing-indexnow/SKILL.md) | A PR: IndexNow key + deploy hook, and a Bing index check of your key URLs | *"Run `bing-indexnow` for our pricing and vs pages"* |
 
-## End-to-end workflows
+## The fixes
 
-1. **Free AI check in 30 minutes.** `buyer-prompts`, then `ai-shortlist-check`, then `google-vs-ai-gap`.
-2. **Win the cost prompts.** `ai-shortlist-check` (cost prompts), then `price-answer-page`, then `aeo-schema`, then `bing-indexnow`.
-3. **Get described right.** `ai-brand-description`, then `entity-statement`, then `best-for-lines`, then `aeo-schema`.
-4. **Win the compare prompts.** `ai-shortlist-check` (compare prompts), then `vs-pages`, then `answer-first`.
-5. **Before anything else.** `ai-crawler-access`, then `ai-referrals-ga4`, so you can see what changes.
+Finding the gap is free and closing it is what we sell. The fixes we make are price pages AI can quote, one "best for" line used everywhere, vs pages, a plain description of what you are, answers moved to the top of the page, AI crawler access, schema, getting you onto the lists AI cites, internal links and pruning.
+
+The fixed-price place to start is our [price and facts check](https://aroview.com/price-check?src=github-readme-fixes) for $290. We ask ChatGPT and Google AI Mode 48 times what you charge, read your site and the pages the answers cite, and send you each wrong price with the page it's on and the wording we'd use to correct it. We ask the same questions again after 30 days.
+
+For the whole job, [Aroview](https://aroview.com/?src=github-readme-fixes) does it for you.
 
 ## Built by Aroview
 

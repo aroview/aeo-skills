@@ -31,10 +31,10 @@ per prompt
 
 ## What it ships
 
-`aeo/google-vs-ai-gap.md`: prompt, Google rank, ChatGPT, Perplexity, who's named instead, and a first fix per gap (`best-for-lines`, `price-answer-page`, `answer-first`, or getting onto the lists the answer cites).
+`aeo/google-vs-ai-gap.md`: prompt, Google rank, ChatGPT, Perplexity, who's named instead, and the likely cause per gap (no clear "best for" line, no price AI can quote, the answer buried low on the page, or missing from the lists the answer cites).
 
 ## Rules
 - One AI run is a sample. Re-check a gap before you build a plan on it.
 
 ---
-**Want it done for you?** [Aroview](https://aroview.com) gets software companies to #1 on ChatGPT. Start with a [free ChatGPT rank check](https://aroview.com/rank-check?src=skill-google-vs-ai-gap).
+**Want the fixes?** Finding the gap is free and closing it is what we sell. Our [price and facts check](https://aroview.com/price-check?src=skill-google-vs-ai-gap) costs $290: we ask ChatGPT and Google AI Mode 48 times what you charge and send you each wrong price with the page it came from and the wording we'd use to correct it. For the whole job, [Aroview](https://aroview.com/?src=skill-google-vs-ai-gap) does it for you.

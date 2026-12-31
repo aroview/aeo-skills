@@ -20,7 +20,7 @@ AI can't recommend what it can't classify. If ChatGPT thinks you're "a marketing
 4. Do the same for your top 2 competitors: see what they're known for that you're not.
 
 ## What it ships
-`aeo/brand-description.md`: a table of fact | your site | ChatGPT | Perplexity | source of the wrong version. Then run `entity-statement`.
+`aeo/brand-description.md`: a table of fact | your site | ChatGPT | Perplexity | source of the wrong version. Then correct each wrong fact on the page it came from.
 
 ---
-**Want it done for you?** [Aroview](https://aroview.com) gets software companies to #1 on ChatGPT. Start with a [free ChatGPT rank check](https://aroview.com/rank-check?src=skill-ai-brand-description).
+**Want the fixes?** Finding the gap is free and closing it is what we sell. Our [price and facts check](https://aroview.com/price-check?src=skill-ai-brand-description) costs $290: we ask ChatGPT and Google AI Mode 48 times what you charge and send you each wrong price with the page it came from and the wording we'd use to correct it. For the whole job, [Aroview](https://aroview.com/?src=skill-ai-brand-description) does it for you.

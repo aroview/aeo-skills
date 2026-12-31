@@ -1,11 +1,29 @@
 {
   "name": "aeo-skills",
-  "version": "1.2.0",
-  "description": "19 open-source AEO & SEO skills (SKILL.md) for Claude Code, Cursor, Codex and AI agents: shortlist checks, query fan-out, persona-segmented checks, seed-citation outreach, internal link equity, content pruning & CWV, plus core fixes (price pages, best-for lines, vs pages, entity, crawler access, schema).",
-  "author": { "name": "Aroview", "url": "https://aroview.com" },
+  "version": "2.0.0",
+  "description": "8 open-source AEO skills (SKILL.md) for Claude Code, Cursor, Codex and AI agents: buyer prompts, AI shortlist checks, persona-segmented checks, query fan-out, Google vs AI gaps, AI brand descriptions, GA4 AI referrals and IndexNow.",
+  "author": {
+    "name": "Aroview",
+    "url": "https://aroview.com"
+  },
   "homepage": "https://aroview.com",
   "repository": "https://github.com/aroview/aeo-skills",
   "license": "MIT",
-  "keywords": ["aeo", "geo", "answer-engine-optimization", "ai-search", "chatgpt", "perplexity", "llm-seo", "b2b-saas", "skills", "claude-code", "cursor"],
-  "skills": ["./shortlist", "./fixes", "./tracking"]
+  "keywords": [
+    "aeo",
+    "geo",
+    "answer-engine-optimization",
+    "ai-search",
+    "chatgpt",
+    "perplexity",
+    "llm-seo",
+    "b2b-saas",
+    "skills",
+    "claude-code",
+    "cursor"
+  ],
+  "skills": [
+    "./shortlist",
+    "./tracking"
+  ]
 }

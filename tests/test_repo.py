@@ -19,7 +19,7 @@ class Skills(unittest.TestCase):
     def test_descriptions_are_valid_yaml(self):
         """`npx skills add` silently skips a skill whose unquoted description contains ': '."""
         files = sorted(ROOT.glob("*/*/SKILL.md"))
-        self.assertEqual(len(files), 19)
+        self.assertEqual(len(files), 8)
         for f in files:
             head = f.read_text().split("---")[1]
             name = re.search(r"^name: (.+)$", head, re.M).group(1)

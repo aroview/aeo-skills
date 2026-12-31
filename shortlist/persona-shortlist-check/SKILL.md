@@ -37,4 +37,4 @@ A single generic "best X" page rarely wins every kind of buyer. Splitting the ch
 - One run is a sample, so confirm a shift across repeat runs on separate days before calling it a win.
 
 ---
-**Want it done for you?** [Aroview](https://aroview.com) gets software companies to #1 on ChatGPT. Start with a [free ChatGPT rank check](https://aroview.com/rank-check?src=skill-persona-shortlist-check).
+**Want the fixes?** Finding the gap is free and closing it is what we sell. Our [price and facts check](https://aroview.com/price-check?src=skill-persona-shortlist-check) costs $290: we ask ChatGPT and Google AI Mode 48 times what you charge and send you each wrong price with the page it came from and the wording we'd use to correct it. For the whole job, [Aroview](https://aroview.com/?src=skill-persona-shortlist-check) does it for you.
